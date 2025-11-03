@@ -1,0 +1,3 @@
+from projeto_atleta.categorias.models import CategoriaModel
+from projeto_atleta.centro_treinamento.models import CentroTreinamentoModel
+from projeto_atleta.atleta.models import AtletaModel
